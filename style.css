@@ -649,3 +649,4 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .insta__text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; max-width: 640px; }
 .insta__text h2 { font-size: 56px; line-height: 1.02; letter-spacing: -0.01em; }
 @media (max-width: 640px) { .insta__text h2 { font-size: 40px; } }
+.insta--home { padding-top: 0; padding-bottom: 96px; }
