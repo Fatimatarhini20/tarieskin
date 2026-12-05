@@ -657,3 +657,7 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .header-notes span { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .header-notes i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--gold); color: #7A5A3C; font-size: 10px; font-weight: 700; font-style: normal; line-height: 1; }
 @media (max-width: 760px) { .site-header__right { align-items: flex-start; width: 100%; } .header-notes { justify-content: flex-start; } }
+
+/* Google Maps-link under adressen */
+.details .details__map { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 15px; font-weight: 700; color: #E1C8AA; border-bottom: 1px solid rgba(225, 200, 170, 0.6); padding-bottom: 2px; }
+.details .details__map:hover { color: #FBF7F3; }
