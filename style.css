@@ -661,3 +661,15 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 /* Google Maps-link under adressen */
 .details .details__map { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 15px; font-weight: 700; color: #E1C8AA; border-bottom: 1px solid rgba(225, 200, 170, 0.6); padding-bottom: 2px; }
 .details .details__map:hover { color: #FBF7F3; }
+
+/* Forside: "Mere info"-fane i menuen */
+.info { position: relative; }
+.info summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 12px 0; }
+.info summary::-webkit-details-marker { display: none; }
+.info summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.info[open] summary svg { transform: rotate(180deg); }
+.info__panel { position: absolute; inset-inline-end: 0; top: 100%; z-index: 20; width: min(420px, 86vw); box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; background: #FAF1E6; border: 1px solid #DCC3A5; border-radius: 20px; padding: 20px 24px; box-shadow: 0 18px 40px -22px rgba(58, 43, 37, 0.45); font-weight: 400; }
+.info__row { display: flex; align-items: center; gap: 12px; font-size: 15px; color: var(--ink); }
+.info__row i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1px solid #C9AA86; background: #FFFFFF; color: #7A5A3C; font-size: 12px; font-weight: 700; font-style: normal; line-height: 1; }
+.info__panel .policy { margin-top: 4px; padding-top: 18px; }
+@media (max-width: 760px) { .info { position: static; } .info__panel { inset-inline: 0; width: auto; } }
