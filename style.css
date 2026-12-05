@@ -650,3 +650,10 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .insta__text h2 { font-size: 56px; line-height: 1.02; letter-spacing: -0.01em; }
 @media (max-width: 640px) { .insta__text h2 { font-size: 40px; } }
 .insta--home { padding-top: 0; padding-bottom: 96px; }
+
+/* Parkering og S-tog under menuen (forsiden) */
+.site-header__right { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.header-notes { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 20px; font-size: 13px; color: var(--muted); }
+.header-notes span { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.header-notes i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--gold); color: #7A5A3C; font-size: 10px; font-weight: 700; font-style: normal; line-height: 1; }
+@media (max-width: 760px) { .site-header__right { align-items: flex-start; width: 100%; } .header-notes { justify-content: flex-start; } }
