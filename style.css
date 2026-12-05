@@ -640,3 +640,6 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .details__note { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 15px; color: var(--on-dark-muted); }
 .details__note + .details__note { margin-top: 10px; }
 .details__note i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border-radius: 50%; border: 1px solid rgba(225, 200, 170, 0.6); color: #E1C8AA; font-size: 12px; font-weight: 700; font-style: normal; line-height: 1; }
+
+/* Lokalområde ved adressen */
+.details__area { display: block; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(225, 200, 170, 0.2); font-size: 15px; line-height: 1.5; color: var(--on-dark-muted); }
