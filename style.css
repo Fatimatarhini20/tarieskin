@@ -643,3 +643,9 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 
 /* Lokalområde ved adressen */
 .details__area { display: block; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(225, 200, 170, 0.2); font-size: 15px; line-height: 1.5; color: var(--on-dark-muted); }
+
+/* Instagram-sektion på Behandlinger */
+.insta { padding-top: 96px; padding-bottom: 0; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; }
+.insta__text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; max-width: 640px; }
+.insta__text h2 { font-size: 56px; line-height: 1.02; letter-spacing: -0.01em; }
+@media (max-width: 640px) { .insta__text h2 { font-size: 40px; } }
