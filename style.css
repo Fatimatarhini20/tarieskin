@@ -673,3 +673,47 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .info__row i { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1px solid #C9AA86; background: #FFFFFF; color: #7A5A3C; font-size: 12px; font-weight: 700; font-style: normal; line-height: 1; }
 .info__panel .policy { margin-top: 4px; padding-top: 18px; }
 @media (max-width: 760px) { .info { position: static; } .info__panel { inset-inline: 0; width: auto; } }
+
+/* ---------- Menu: behandlinger-dropdown ---------- */
+.nav-dd { position: relative; }
+.nav-dd__sum { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 12px 0; user-select: none; }
+.nav-dd__sum::-webkit-details-marker { display: none; }
+.nav-dd__sum.is-current { border-bottom: 2px solid var(--gold); }
+.nav-dd__sum:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.nav-dd__list { position: absolute; inset-inline-start: 0; top: 100%; z-index: 30; display: flex; flex-direction: column; gap: 2px; min-width: 230px; background: #FFFFFF; border: 1px solid var(--gold); border-radius: 18px; padding: 8px; box-shadow: 0 18px 40px -22px rgba(58, 43, 37, 0.45); }
+.nav .nav-dd__list a { padding: 10px 14px; border-radius: 12px; font-size: 15px; white-space: nowrap; font-weight: 500; }
+.nav .nav-dd__list a:hover { background: rgba(201, 170, 134, 0.18); }
+.nav .nav-dd__list a.is-current { font-weight: 700; background: rgba(201, 170, 134, 0.28); border-bottom: 0; }
+
+/* ---------- Behandlingsundersider ---------- */
+.crumbs { font-size: 15px; color: var(--muted); }
+.crumbs a { color: var(--muted); }
+.tx-meta { font-size: 20px; font-weight: 700; color: var(--ink); }
+.tx-rows { padding-bottom: 72px; }
+.tx-row { display: flex; flex-wrap: wrap; gap: 20px 64px; padding: 40px 0; border-top: 1px solid var(--line); }
+.tx-row__head { flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.tx-row__head h2 { font-size: 36px; line-height: 1.1; }
+.tx-row__head h3 { font-size: 34px; line-height: 1.1; }
+.tx-row__body { flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.tx-row__body .text { font-size: 17px; margin: 0; }
+.tx-note { margin: 0; border-inline-start: 2px solid var(--gold); padding-inline-start: 16px; font-size: 15px; line-height: 1.55; font-style: italic; color: var(--muted); }
+.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: nowrap; gap: 0 6px; position: relative; counter-reset: s; }
+.steps::before { content: ""; position: absolute; top: 15px; inset-inline: calc(50% / var(--n, 4)); height: 2px; background: var(--line); }
+.steps li { counter-increment: s; position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 13px; color: var(--muted); }
+.steps li::before { content: counter(s); flex: none; z-index: 1; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--gold); background: var(--bg); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: var(--accent); }
+.steps li { padding: 0; }
+@media (max-width: 760px) {
+  .steps { flex-direction: column; gap: 12px; }
+  .steps::before { display: none; }
+  .steps li { flex-direction: row; text-align: start; align-items: center; gap: 14px; font-size: 16px; }
+}
+.tx-faq { background: var(--blush-soft); padding: 72px 0 64px; }
+.tx-faq__inner { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.faq { width: 100%; max-width: 820px; }
+.faq details { border-top: 1px solid var(--line); padding: 20px 0; }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 19px; font-weight: 700; line-height: 1.4; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; font-size: 24px; color: var(--accent); line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq p { margin: 14px 0 0; font-size: 17px; line-height: 1.65; color: var(--muted); max-width: 760px; }
