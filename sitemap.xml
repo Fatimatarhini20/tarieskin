@@ -320,4 +320,36 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/vipper-bryn.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/vipper-bryn.html"/>
   </url>
+  <url>
+    <loc>https://www.tarieskin.dk/rynkebehandling.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/en/rynkebehandling.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/sv/rynkebehandling.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/ar/rynkebehandling.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/rynkebehandling.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/rynkebehandling.html"/>
+  </url>
 </urlset>
