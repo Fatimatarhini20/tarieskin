@@ -760,3 +760,6 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
   h2 { font-size: clamp(30px, 8.5vw, 40px); }
 }
 body { overflow-x: clip; }
+
+/* Footer: CVR på egen linje under copyright, aldrig delt */
+.footer__cvr { display: block; white-space: nowrap; margin-top: 4px; }
