@@ -186,6 +186,17 @@ em.accent { font-style: italic; color: var(--accent); }
   justify-content: center;
 }
 
+.hero__photo {
+  display: block;
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1.5px solid rgba(201, 170, 134, 0.85);
+  border-radius: 999px 999px 28px 28px;
+}
+
 .arch {
   position: relative;
   width: 330px;
