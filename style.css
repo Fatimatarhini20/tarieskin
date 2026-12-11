@@ -762,4 +762,7 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 body { overflow-x: clip; }
 
 /* Footer: CVR på egen linje under copyright, aldrig delt */
-.footer__cvr { display: block; white-space: nowrap; margin-top: 4px; }
+.footer__cvr { display: inline-block; white-space: nowrap; margin-inline-start: 10px; }
+@media (max-width: 600px) {
+  .footer__cvr { display: block; margin-inline-start: 0; margin-top: 8px; }
+}
