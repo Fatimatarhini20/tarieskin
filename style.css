@@ -766,3 +766,18 @@ body { overflow-x: clip; }
 @media (max-width: 600px) {
   .footer__cvr { display: block; margin-inline-start: 0; margin-top: 8px; }
 }
+
+/* Infoboks: link til Rynkebehandling på microneedling-siderne */
+.info-box { background: #FAF1E6; border: 1px solid #DCC3A5; border-radius: 28px; padding: 32px 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; margin-top: 8px; }
+.info-box > div { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.info-box h3 { margin: 0; font-size: 28px; line-height: 1.15; }
+.info-box p { margin: 0; font-size: 17px; line-height: 1.65; color: var(--muted); }
+.info-box__link { font-size: 15px; font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid #C9A67C; padding: 4px 0; }
+@media (max-width: 600px) { .info-box { padding: 24px 22px; } .info-box h3 { font-size: 24px; } }
+
+/* Forstå din hud: lagliste og links */
+.layers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; counter-reset: l; }
+.layers li { counter-increment: l; display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.5; color: var(--muted); }
+.layers li::before { content: counter(l); flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--gold); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--accent); }
+.layers strong { color: var(--ink); }
+.tx-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
