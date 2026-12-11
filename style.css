@@ -752,3 +752,11 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
   .card__visual { height: 120px; }
   .reviews { padding-bottom: 64px; }
 }
+
+/* ---------- Mobil: lange ord må aldrig skjules bag skærmkanten ---------- */
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 600px) {
+  h1 { font-size: clamp(32px, 9vw, 48px); }
+  h2 { font-size: clamp(30px, 8.5vw, 40px); }
+}
+body { overflow-x: clip; }
