@@ -289,38 +289,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/led-lysbehandling.html"/>
   </url>
   <url>
-    <loc>https://www.tarieskin.dk/vipper-bryn.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-  </url>
-  <url>
-    <loc>https://www.tarieskin.dk/en/vipper-bryn.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-  </url>
-  <url>
-    <loc>https://www.tarieskin.dk/sv/vipper-bryn.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-  </url>
-  <url>
-    <loc>https://www.tarieskin.dk/ar/vipper-bryn.html</loc>
-    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/vipper-bryn.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/vipper-bryn.html"/>
-  </url>
-  <url>
     <loc>https://www.tarieskin.dk/rynkebehandling.html</loc>
     <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/rynkebehandling.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/rynkebehandling.html"/>
@@ -383,5 +351,69 @@
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/forstaa-din-hud.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/forstaa-din-hud.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/forstaa-din-hud.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/lash-lift.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/lash-lift.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/en/lash-lift.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/lash-lift.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/sv/lash-lift.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/lash-lift.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/ar/lash-lift.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/lash-lift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/lash-lift.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/bryn.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/bryn.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/en/bryn.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/bryn.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/sv/bryn.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/bryn.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/ar/bryn.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/bryn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/bryn.html"/>
   </url>
 </urlset>
