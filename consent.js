@@ -1,5 +1,5 @@
 (function () {
-  var GTM = 'GTM-NQC7LCXW', KEY = 'tsConsent';
+  var GA = 'G-GH800CBN8J', KEY = 'tsConsent';
   var lang = (document.documentElement.lang || 'da').slice(0, 2);
   var T = {
     da: ['Vi bruger cookies til statistik', 'Med dit samtykke måler vi, hvordan siden bruges, så vi kan forbedre den. Du kan altid ændre dit valg.', 'Accepter', 'Afvis', 'Læs mere', 'cookies.html'],
@@ -11,11 +11,12 @@
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function loadGtm() {
-    if (window.__tsGtm) return; window.__tsGtm = 1;
+    if (window.__tsGa) return; window.__tsGa = 1;
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date()); window.gtag('config', GA);
     var s = document.createElement('script'); s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
     document.head.appendChild(s);
   }
   function banner() {
