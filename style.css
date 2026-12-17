@@ -788,9 +788,6 @@ body { overflow-x: clip; }
 .fact-box dt { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
 .fact-box dd { margin: 6px 0 0; font-size: 17px; font-weight: 700; line-height: 1.35; color: var(--ink); font-variant-numeric: tabular-nums; }
 .fact-line { display: block; margin-bottom: 8px; font-weight: 700; color: var(--ink); }
-/* Forside: korte fakta under intro */
-.hero__facts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 10px; }
-.hero__facts li { font-size: 15px; font-weight: 700; padding: 8px 14px; border: 1px solid var(--gold); border-radius: 999px; background: #FFFFFF; }
 /* Gavekort */
 .gift-teaser { padding-top: 72px; }
 .gift-teaser__box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; padding: 40px 44px; border-radius: 32px; background: var(--blush-soft, #F6EDE6); border: 1px solid var(--line); }
