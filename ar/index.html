@@ -238,5 +238,6 @@ if(d&&d.success){f.reset();s.textContent=f.dataset.ok;s.className='form__status 
 </script>
 <dialog id="policy-dialog" class="policy-dialog" aria-labelledby="policy-title"><div class="policy-dialog__box"><h2 id="policy-title">سياسة الحجز</h2><div class="policy policy--plain"><ul><li>يُرجى الحضور في الموعد المحدد لجلستك.</li><li>يُرجى إبلاغنا قبل 24 ساعة على الأقل عند الإلغاء أو تغيير الموعد.</li><li>قد تُفرض رسوم على الإلغاء المتأخر أو عدم الحضور.</li><li>يُرجى إخباري بأي حساسية أو مشكلات جلدية أو أدوية أو علاجات حديثة.</li><li>الإضافات أثناء الجلسة تُحتسب بشكل منفصل.</li></ul><p class="policy__thanks">شكرًا لكِ 🤍</p></div><button type="button" class="btn btn--small policy-dialog__close" data-policy-close>إغلاق</button></div></dialog>
 <script>(function(){var d=document.getElementById("policy-dialog");if(!d)return;document.addEventListener("click",function(e){var t=e.target;if(t.closest("[data-policy]")){e.preventDefault();if(d.showModal){d.showModal();}else{d.setAttribute("open","");}}else if(t.closest("[data-policy-close]")||t===d){d.close();}});})();</script>
+<script src="../consent.js" defer></script>
 </body>
 </html>
