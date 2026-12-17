@@ -712,9 +712,11 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .steps li::before { content: counter(s); flex: none; z-index: 1; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--gold); background: var(--bg); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: var(--accent); }
 .steps li { padding: 0; }
 @media (max-width: 760px) {
-  .steps { flex-direction: column; gap: 12px; }
+  .steps { flex-direction: column; gap: 18px; }
   .steps::before { display: none; }
-  .steps li { flex-direction: row; text-align: start; align-items: center; gap: 14px; font-size: 16px; }
+  .steps li { flex-direction: row; text-align: start; align-items: flex-start; gap: 16px; font-size: 16px; line-height: 1.5; }
+  .steps li::before { margin-top: -4px; }
+  .steps li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 15px; top: 28px; bottom: -22px; width: 2px; background: var(--line); }
 }
 .tx-faq { background: var(--blush-soft); padding: 72px 0 64px; }
 .tx-faq__inner { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
@@ -781,3 +783,35 @@ body { overflow-x: clip; }
 .layers li::before { content: counter(l); flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--gold); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--accent); }
 .layers strong { color: var(--ink); }
 .tx-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+
+/* Faktaboks på behandlingssider */
+.fact-box { margin: 0; width: 100%; max-width: 900px; display: flex; flex-wrap: wrap; gap: 1px; background: var(--line); border: 1px solid var(--gold); border-radius: 20px; overflow: hidden; }
+.fact-box div { flex: 1 1 150px; min-width: 0; padding: 16px 20px; background: #FFFFFF; }
+.fact-box dt { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+.fact-box dd { overflow-wrap: anywhere; hyphens: auto; margin: 6px 0 0; font-size: 17px; font-weight: 700; line-height: 1.35; color: var(--ink); font-variant-numeric: tabular-nums; }
+.fact-line { display: block; margin-bottom: 8px; font-weight: 700; color: var(--ink); }
+/* Gavekort */
+.gift-teaser { padding-top: 72px; }
+.gift-teaser__box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; padding: 40px 44px; border-radius: 32px; background: var(--blush-soft, #F6EDE6); border: 1px solid var(--line); }
+.gift-teaser__box > div { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.gift-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; max-width: 560px; }
+.gift-list li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 18px; color: var(--ink); }
+.gift-list li span:last-child { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 600px) { .gift-teaser__box { padding: 28px 24px; } }
+/* Cookie-banner */
+.cookie-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000; max-width: 720px; margin: 0 auto; background: var(--white); border: 1px solid var(--card-line); border-radius: 20px; box-shadow: 0 10px 40px rgba(58,43,37,.14); padding: 20px 22px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+.cookie-banner__text { flex: 1 1 320px; }
+.cookie-banner strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 4px; }
+.cookie-banner p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.cookie-banner a { color: var(--accent); text-decoration: underline; }
+.cookie-banner__btns { display: flex; gap: 10px; flex: none; }
+.cookie-btn { font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 11px 22px; border: 1px solid var(--ink); background: var(--ink); color: var(--on-dark); }
+.cookie-btn--ghost { background: transparent; color: var(--ink); }
+.cookie-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 520px) { .cookie-banner { left: 10px; right: 10px; bottom: 10px; padding: 16px; } .cookie-banner__btns { width: 100%; } .cookie-btn { flex: 1; } }
+
+/* Faktaboks: celler må aldrig løbe ind i hinanden på små skærme */
+@media (max-width: 600px) {
+  .fact-box div { flex: 1 1 130px; padding: 14px 16px; }
+  .fact-box dd { font-size: 16px; }
+}

@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="../style.css?v=20261211f">
+<link rel="stylesheet" href="../style.css?v=20261217b">
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hem", "item": "https://www.tarieskin.dk/sv/"}, {"@type": "ListItem", "position": 2, "name": "Förstå din hud", "item": "https://www.tarieskin.dk/sv/forstaa-din-hud.html"}]}</script>
 </head>
@@ -54,7 +54,7 @@
 <section class="page-intro">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Hem</a> / <span aria-current="page">Förstå din hud</span></nav>
 <p class="eyebrow">Förstå din hud</p>
-<h1>Hudens uppbyggnad och hudvård i Greve | Tarie Skin</h1>
+<h1>Hudens uppbyggnad och <em class="accent">hudvård</em></h1>
 </section>
 <section class="wrap tx-rows">
 <div class="tx-row"><div class="tx-row__head"><h2>Hudens uppbyggnad</h2></div><div class="tx-row__body"><p class="text">Huden är kroppens största organ och vårt skydd mot omvärlden. Den består av tre lager som samarbetar.</p><ol class="layers"><li><span><strong>Överhuden (epidermis)</strong>. Det yttersta lagret. Den skyddar mot vatten, bakterier och miljöpåverkan och förnyar sig hela tiden.</span></li><li><span><strong>Läderhuden (dermis)</strong>. Mellanlagret med kollagen och elastin, blodkärl, nerver och körtlar. Det ger huden fasthet och elasticitet.</span></li><li><span><strong>Underhuden (hypodermis)</strong>. Det innersta lagret av fett och bindväv. Det isolerar och skyddar mot stötar.</span></li></ol></div></div>
@@ -142,5 +142,6 @@ if(d&&d.success){f.reset();s.textContent=f.dataset.ok;s.className='form__status 
 </script>
 <dialog id="policy-dialog" class="policy-dialog" aria-labelledby="policy-title"><div class="policy-dialog__box"><h2 id="policy-title">Bokningspolicy</h2><div class="policy policy--plain"><ul><li>Var vänlig kom i tid till din behandling.</li><li>Avboka eller boka om senast 24 timmar innan.</li><li>Sen avbokning och uteblivande kan medföra en avgift.</li><li>Berätta gärna om eventuella allergier, hudproblem, mediciner eller nyligen genomförda behandlingar.</li><li>Tillägg under en behandling debiteras separat.</li></ul><p class="policy__thanks">Tack 🤍</p></div><button type="button" class="btn btn--small policy-dialog__close" data-policy-close>Stäng</button></div></dialog>
 <script>(function(){var d=document.getElementById("policy-dialog");if(!d)return;document.addEventListener("click",function(e){var t=e.target;if(t.closest("[data-policy]")){e.preventDefault();if(d.showModal){d.showModal();}else{d.setAttribute("open","");}}else if(t.closest("[data-policy-close]")||t===d){d.close();}});})();</script>
+<script src="../consent.js" defer></script>
 </body>
 </html>
