@@ -418,5 +418,34 @@
   </url>
   <url>
     <loc>https://www.tarieskin.dk/gavekort.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/gavekort.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/en/gavekort.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/gavekort.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/sv/gavekort.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/gavekort.html"/>
+  </url>
+  <url>
+    <loc>https://www.tarieskin.dk/ar/gavekort.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.tarieskin.dk/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tarieskin.dk/en/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tarieskin.dk/sv/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.tarieskin.dk/ar/gavekort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tarieskin.dk/gavekort.html"/>
   </url>
 </urlset>
