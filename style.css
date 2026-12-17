@@ -815,3 +815,31 @@ body { overflow-x: clip; }
   .fact-box div { flex: 1 1 130px; padding: 14px 16px; }
   .fact-box dd { font-size: 16px; }
 }
+
+/* ---------- Mobil: fast topbjælke (menu, logo, Book tid) ---------- */
+.nav-toggle { display: none; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: 76px; }
+  .site-header.has-toggle { position: sticky; top: 0; z-index: 60; flex-wrap: wrap; flex-direction: row; align-items: center; justify-content: flex-start; gap: 0 12px; padding: 8px var(--gutter); background: var(--bg, #FBF7F3); box-shadow: 0 1px 0 rgba(201, 170, 134, 0.45); max-height: 100vh; max-height: 100dvh; overflow-y: auto; box-sizing: border-box; width: 100%; }
+  .has-toggle .site-header__right, .has-toggle .nav { display: contents; }
+  .has-toggle .nav-toggle { display: inline-flex; align-items: center; justify-content: center; order: 1; flex: none; width: 44px; height: 44px; padding: 0; margin-inline-start: -8px; background: none; border: 0; color: inherit; cursor: pointer; }
+  .has-toggle .nav-toggle:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; border-radius: 12px; }
+  .has-toggle .brand { order: 2; flex: 1 1 auto; min-width: 0; gap: 10px; }
+  .has-toggle .brand img { height: 36px; }
+  .has-toggle .brand__name { font-size: 15px; letter-spacing: 0.14em; white-space: nowrap; }
+  .has-toggle .nav a.btn { order: 3; flex: none; padding: 10px 18px; font-size: 15px; }
+  /* Resten af menuen ligger skjult, til ☰ trykkes */
+  .has-toggle .nav > :not(a.btn), .has-toggle .header-notes { order: 4; flex: 0 0 100%; display: none; }
+  .has-toggle.is-open .nav > :not(a.btn) { display: block; }
+  .has-toggle.is-open .nav > a:not(.btn) { padding: 14px 0; border-top: 1px solid rgba(201, 170, 134, 0.35); border-bottom: 0; }
+  .has-toggle.is-open .nav > details { border-top: 1px solid rgba(201, 170, 134, 0.35); }
+  .has-toggle.is-open .header-notes { display: flex; padding: 12px 0 4px; }
+  .has-toggle .nav-dd__list, .has-toggle .info__panel, .has-toggle .lang ul { position: static; width: auto; min-width: 0; box-shadow: none; margin: 0 0 8px; }
+  .has-toggle .nav-dd__list { border: 0; padding: 0 0 4px 12px; }
+  .has-toggle .lang { padding: 10px 0; }
+}
+
+/* Computer: Book tid-knappen følger med, når man scroller forbi menuen */
+@media (min-width: 761px) {
+  .book-float .site-header .nav a.btn { position: fixed; top: 16px; inset-inline-end: 24px; z-index: 60; box-shadow: 0 10px 28px -10px rgba(58, 43, 37, 0.55); }
+}
