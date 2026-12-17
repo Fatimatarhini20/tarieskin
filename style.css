@@ -712,9 +712,11 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .steps li::before { content: counter(s); flex: none; z-index: 1; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--gold); background: var(--bg); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: var(--accent); }
 .steps li { padding: 0; }
 @media (max-width: 760px) {
-  .steps { flex-direction: column; gap: 12px; }
+  .steps { flex-direction: column; gap: 18px; }
   .steps::before { display: none; }
-  .steps li { flex-direction: row; text-align: start; align-items: center; gap: 14px; font-size: 16px; }
+  .steps li { flex-direction: row; text-align: start; align-items: flex-start; gap: 16px; font-size: 16px; line-height: 1.5; }
+  .steps li::before { margin-top: -4px; }
+  .steps li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 15px; top: 28px; bottom: -22px; width: 2px; background: var(--line); }
 }
 .tx-faq { background: var(--blush-soft); padding: 72px 0 64px; }
 .tx-faq__inner { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
