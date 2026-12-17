@@ -711,7 +711,7 @@ html[lang="ar"] .field > span { letter-spacing: 0; text-transform: none; }
 .steps li { counter-increment: s; position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 13px; color: var(--muted); }
 .steps li::before { content: counter(s); flex: none; z-index: 1; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--gold); background: var(--bg); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: var(--accent); }
 .steps li { padding: 0; }
-@media (max-width: 760px) {
+@media (min-width: 0px) {
   .steps { flex-direction: column; gap: 18px; }
   .steps::before { display: none; }
   .steps li { flex-direction: row; text-align: start; align-items: flex-start; gap: 16px; font-size: 16px; line-height: 1.5; }
