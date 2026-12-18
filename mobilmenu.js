@@ -1,9 +1,8 @@
 (function () {
   var h = document.querySelector('.site-header');
   if (!h || h.querySelector('.nav-toggle')) return;
-  var bk = h.querySelector('.nav a.btn');
-  function float() { document.documentElement.classList.toggle('book-float', !!bk && window.innerWidth > 760 && window.scrollY > h.offsetHeight); }
-  window.addEventListener('scroll', float, { passive: true }); window.addEventListener('resize', float); float();
+  function stuck() { h.classList.toggle('is-stuck', window.innerWidth > 760 && window.scrollY > 40); }
+  window.addEventListener('scroll', stuck, { passive: true }); window.addEventListener('resize', stuck); stuck();
   var lang = (document.documentElement.lang || 'da').slice(0, 2);
   var label = { da: 'Menu', en: 'Menu', sv: 'Meny', ar: 'القائمة' }[lang] || 'Menu';
   var b = document.createElement('button');
