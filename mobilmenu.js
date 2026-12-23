@@ -1,8 +1,20 @@
 (function () {
   var h = document.querySelector('.site-header');
   if (!h || h.querySelector('.nav-toggle')) return;
-  function stuck() { h.classList.toggle('is-stuck', window.innerWidth > 760 && window.scrollY > 40); }
-  window.addEventListener('scroll', stuck, { passive: true }); window.addEventListener('resize', stuck); stuck();
+  // Bjælken bliver lavere ved scroll. Forskellen lægges i margin, så siden under ikke flytter sig (ellers ryster bjælken).
+  var on = false;
+  function setStuck(v) {
+    if (v === on) return;
+    var full = h.offsetHeight;
+    on = v;
+    h.style.marginBottom = '';
+    h.classList.toggle('is-stuck', v);
+    if (v) h.style.marginBottom = (full - h.offsetHeight) + 'px';
+  }
+  function stuck() { setStuck(window.innerWidth > 760 && window.scrollY > (on ? 10 : 40)); }
+  window.addEventListener('scroll', stuck, { passive: true });
+  window.addEventListener('resize', function () { setStuck(false); stuck(); });
+  stuck();
   var lang = (document.documentElement.lang || 'da').slice(0, 2);
   var label = { da: 'Menu', en: 'Menu', sv: 'Meny', ar: 'القائمة' }[lang] || 'Menu';
   var b = document.createElement('button');
