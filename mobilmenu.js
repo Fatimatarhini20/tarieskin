@@ -1,8 +1,35 @@
 (function () {
   var h = document.querySelector('.site-header');
   if (!h || h.querySelector('.nav-toggle')) return;
-  function stuck() { h.classList.toggle('is-stuck', window.innerWidth > 760 && window.scrollY > 40); }
-  window.addEventListener('scroll', stuck, { passive: true }); window.addEventListener('resize', stuck); stuck();
+  // Bjælken bliver gradvist lavere i takt med scroll (--p går fra 0 til 1).
+  // Forskellen lægges i margin, så siden under ikke flytter sig.
+  var full = 0, range = 1, last = -1;
+  function height() { return h.getBoundingClientRect().height; }
+  function setP(p) {
+    if (p === last) return;
+    last = p;
+    h.style.setProperty('--p', p);
+    h.style.marginBottom = p ? (full - height()) + 'px' : '';
+    h.classList.toggle('is-stuck', p === 1);
+  }
+  function onScroll() {
+    // Browserens egen scroll-justering må ikke blande sig, mens bjælken ændrer højde
+    var top = window.innerWidth > 760 && window.scrollY < range + 200;
+    if (top || last !== 1) document.documentElement.style.overflowAnchor = window.innerWidth > 760 ? 'none' : '';
+    else document.documentElement.style.overflowAnchor = '';
+    setP(window.innerWidth > 760 ? Math.min(1, Math.max(0, window.scrollY / range)) : 0);
+  }
+  function measure() {
+    document.documentElement.style.overflowAnchor = 'none';
+    h.style.setProperty('--p', 0); full = height();
+    h.style.setProperty('--p', 1); range = Math.max(1, full - height());
+    last = -1; onScroll();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', measure);
+  window.addEventListener('load', measure);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  measure();
   var lang = (document.documentElement.lang || 'da').slice(0, 2);
   var label = { da: 'Menu', en: 'Menu', sv: 'Meny', ar: 'القائمة' }[lang] || 'Menu';
   var b = document.createElement('button');
