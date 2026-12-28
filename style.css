@@ -848,3 +848,5 @@ body { overflow-x: clip; }
   .site-header.is-stuck .header-notes { display: none; }
   html { scroll-padding-top: 90px; }
 }
+
+.footer__updated { flex: 1 1 100%; margin-top: 4px; padding-top: 14px; border-top: 1px solid rgba(0,0,0,.08); font-size: 13px; line-height: 1.5; opacity: .8; }
